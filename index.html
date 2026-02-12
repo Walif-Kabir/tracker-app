@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Walif Weekly Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>Walif Weekly Tracker</h1>
+
+  <div class="controls">
+    <div class="select-group">
+      <select id="monthSelect"></select>
+      <select id="weekSelect"></select>
+    </div>
+    <button id="jumpToday" class="btn-secondary">Jump to Today</button>
+  </div>
+
+  <div class="stats-container">
+    <div class="progress-wrapper">
+      <span>Daily Goal Progress</span>
+      <div class="progress-bar"><div id="progressFill"></div></div>
+    </div>
+    <button id="clearData">Reset Week</button>
+  </div>
+
+  <div class="table-scroll">
+    <table id="habitTable">
+      <thead>
+        <tr id="headerRow"></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div class="chart-container">
+    <canvas id="weeklyDonut"></canvas>
+  </div>
+
+  <div id="quoteContainer">
+    <p id="quoteText">"Tomorrow is a fresh start. 8 glasses of water. Let's get it."</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
